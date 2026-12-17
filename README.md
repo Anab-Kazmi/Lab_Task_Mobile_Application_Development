@@ -1,35 +1,31 @@
 # 📱 Mobile Application Development
 
-<p align="center">
-  <b>Learning • Building • Creating</b><br>
-  Academic Portfolio | Android Development
-</p>
+\<p align="center">   \<b>Lab Work\</b>\<br>   \<i>BS Software Engineering\</i> \</p>
 
 ---
 
-### 👨‍💻 Student Details
+### 🎓 Student Information
 
-| **Name** | Anab Kazmi |
-|:---|:---|
-| **Roll Number** | 2023-SE-06 |
-| **Program** | BS Software Engineering |
-| **Course** | Mobile Application Development |
+| Detail           | Information                    |
+| :--------------- | :----------------------------- |
+| **Student Name** | Anab Kazmi                     |
+| **Roll Number**  | 2023-SE-06                     |
+| **Course**       | Mobile Application Development |
 
-### 📖 About
+### 📌 About This Repository
 
-This repository showcases my learning journey in Mobile Application Development, featuring practical exercises, academic assignments, and Android development projects. It reflects my hands-on experience and progress in building mobile applications.
+This repository contains my coursework and practical work completed during the Mobile Application Development course. It serves as an organized collection of my academic tasks, programming exercises, and Android development practice.
 
-### 📁 Repository Highlights
+### 📂 Contents
 
-- Android Development Tasks
-- Lab Practicals & Assignments
-- Kotlin Programming
-- Jetpack Compose Practice
-- Mobile Application Projects
+- Practical Lab Tasks
+- Course Assignments
+- Kotlin Programming Exercises
+- Android Development Projects
+- Source Code
 
 ---
 
-<p align="center">
-  <i>Building practical skills through code and creativity.</i><br>
-  <b>Department of Software Engineering</b>
-</p>
+\<p align="center">
+&#x20; \<sub>Department of Software Engineering\</sub>
+\</p>
