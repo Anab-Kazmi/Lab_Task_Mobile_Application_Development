@@ -1,6 +1,6 @@
 # 📱 Mobile Application Development
 
-\<p align="center">   \<b>Lab Work\</b>\<br>   \<i>BS Software Engineering\</i> \</p>
+\<p align="center">   \<b>Coursework & Practical Assignments\</b>\<br>   \<i>BS Software Engineering\</i> \</p>
 
 ---
 
